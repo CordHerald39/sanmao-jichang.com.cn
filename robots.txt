@@ -1,0 +1,22 @@
+User-agent: *
+Allow: /
+Disallow: /assets/js/
+
+# main search engines
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: 360Spider
+Allow: /
+
+User-agent: Sogou web spider
+Allow: /
+
+# sitemap
+Sitemap: https://sanmao-jichang.com.cn/sitemap.xml
